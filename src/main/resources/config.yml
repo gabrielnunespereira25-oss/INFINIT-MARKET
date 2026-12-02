@@ -1,19 +1,76 @@
 
-name: INFINITMARKET
-author: THE INFINIT
-version: 2.0.0
-main: com.theinfinit.marketgui.InfinitMarketPlugin
-api-version: '1.21'
-softdepend: [TheInfinitMarket]
-description: Loja de compra e venda por IC do INFINIT SMP.
+market:
+  title: "&8INFINIT MARKET"
+  categories:
+    minerais:
+      name: "&bMinerais"
+      icon: DIAMOND
+      items:
+        COAL: {buy: 5, sell: 2}
+        COPPER_INGOT: {buy: 5, sell: 2}
+        IRON_INGOT: {buy: 12, sell: 5}
+        GOLD_INGOT: {buy: 25, sell: 10}
+        REDSTONE: {buy: 7, sell: 3}
+        LAPIS_LAZULI: {buy: 7, sell: 3}
+        EMERALD: {buy: 60, sell: 20}
+        DIAMOND: {buy: 100, sell: 70}
+        ANCIENT_DEBRIS: {buy: 450, sell: 200}
+        NETHERITE_INGOT: {buy: 2500, sell: 1000}
+        DIAMOND_BLOCK: {buy: 900, sell: 630}
+        EMERALD_BLOCK: {buy: 500, sell: 180}
+        IRON_BLOCK: {buy: 100, sell: 45}
+        GOLD_BLOCK: {buy: 200, sell: 90}
 
-commands:
-  market:
-    description: Abre o INFINIT MARKET.
-    usage: /market [reload]
-    aliases: [imarket]
+    blocos:
+      name: "&eBlocos"
+      icon: OBSIDIAN
+      items:
+        OBSIDIAN: {buy: 15, sell: 8}
+        STONE: {buy: 3, sell: 1}
+        COBBLESTONE: {buy: 2, sell: 1}
+        STONE_BRICKS: {buy: 5, sell: 2}
+        SAND: {buy: 4, sell: 1}
+        GLASS: {buy: 8, sell: 3}
+        TERRACOTTA: {buy: 8, sell: 3}
+        QUARTZ_BLOCK: {buy: 30, sell: 12}
+        COPPER_BLOCK: {buy: 45, sell: 18}
 
-permissions:
-  infinitmarket.admin:
-    description: Permite recarregar o INFINIT MARKET.
-    default: op
+    agricultura:
+      name: "&aAgricultura"
+      icon: WHEAT
+      items:
+        WHEAT: {buy: 8, sell: 3}
+        CARROT: {buy: 8, sell: 3}
+        POTATO: {buy: 8, sell: 3}
+        BEETROOT: {buy: 8, sell: 3}
+        SUGAR_CANE: {buy: 10, sell: 4}
+        PUMPKIN: {buy: 15, sell: 6}
+        MELON: {buy: 12, sell: 5}
+        CACTUS: {buy: 8, sell: 3}
+        BAMBOO: {buy: 8, sell: 3}
+
+    drops:
+      name: "&cCombate e drops"
+      icon: BLAZE_ROD
+      items:
+        BONE: {buy: 8, sell: 3}
+        STRING: {buy: 10, sell: 4}
+        GUNPOWDER: {buy: 20, sell: 8}
+        ENDER_PEARL: {buy: 35, sell: 15}
+        BLAZE_ROD: {buy: 45, sell: 20}
+        GHAST_TEAR: {buy: 100, sell: 40}
+        SLIME_BALL: {buy: 25, sell: 10}
+        PHANTOM_MEMBRANE: {buy: 40, sell: 15}
+        TOTEM_OF_UNDYING: {buy: 1000, sell: 500}
+
+    especiais:
+      name: "&dEspeciais"
+      icon: ELYTRA
+      items:
+        SHULKER_SHELL: {buy: 150, sell: 60}
+        ELYTRA: {buy: 5000, sell: 2000}
+        TRIDENT: {buy: 2000, sell: 800}
+        NETHER_STAR: {buy: 3000, sell: 1200}
+        DRAGON_HEAD: {buy: 1500, sell: 600}
+        HEART_OF_THE_SEA: {buy: 500, sell: 200}
+        SPONGE: {buy: 100, sell: 40}
