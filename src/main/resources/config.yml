@@ -1,39 +1,19 @@
-# Valores em IC recebidos ao vender 1 unidade ao Market.
 
-market:
-  title: "§8INFINIT MARKET"
+name: INFINITMARKET
+author: THE INFINIT
+version: 2.0.0
+main: com.theinfinit.marketgui.InfinitMarketPlugin
+api-version: '1.21'
+softdepend: [TheInfinitMarket]
+description: Loja de compra e venda por IC do INFINIT SMP.
 
-  categories:
+commands:
+  market:
+    description: Abre o INFINIT MARKET.
+    usage: /market [reload]
+    aliases: [imarket]
 
-    minerais:
-      name: "§bMinerais"
-      icon: DIAMOND
-      items:
-        DIAMOND: 70
-        DIAMOND_BLOCK: 630
-        EMERALD: 20
-        EMERALD_BLOCK: 180
-        IRON_INGOT: 5
-        IRON_BLOCK: 45
-        GOLD_INGOT: 10
-        GOLD_BLOCK: 90
-        NETHERITE_INGOT: 1000
-        ANCIENT_DEBRIS: 200
-        COAL: 2
-        REDSTONE: 3
-        LAPIS_LAZULI: 3
-        COPPER_INGOT: 2
-
-    blocos:
-      name: "§eBlocos"
-      icon: OBSIDIAN
-      items:
-        OBSIDIAN: 8
-
-    drops:
-      name: "§cDrops"
-      icon: ENDER_PEARL
-      items:
-        ENDER_PEARL: 15
-        BLAZE_ROD: 20
-        TOTEM_OF_UNDYING: 500
+permissions:
+  infinitmarket.admin:
+    description: Permite recarregar o INFINIT MARKET.
+    default: op
