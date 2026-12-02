@@ -1,0 +1,19 @@
+
+name: INFINITMARKET
+author: THE INFINIT
+version: 2.0.0
+main: com.theinfinit.marketgui.InfinitMarketPlugin
+api-version: '1.21'
+softdepend: [TheInfinitMarket]
+description: Loja de compra e venda por IC do INFINIT SMP.
+
+commands:
+  market:
+    description: Abre o INFINIT MARKET.
+    usage: /market [reload]
+    aliases: [imarket]
+
+permissions:
+  infinitmarket.admin:
+    description: Permite recarregar o INFINIT MARKET.
+    default: op
